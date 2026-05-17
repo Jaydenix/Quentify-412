@@ -1,0 +1,15 @@
+{
+  "capital": 10000.0,
+  "last_update": null,
+  "holdings": {},
+  "history": [],
+  "pending_signal": {
+    "date": "2026-05-14",
+    "data_date": "2026-05-14",
+    "target_weights": {
+      "sh515880": 0.486275390675476,
+      "sh515070": 0.5137246093245241
+    },
+    "high_updates": {}
+  }
+}

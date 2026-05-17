@@ -1,0 +1,120 @@
+{
+  "strategy": "V16: 行业ETF多因子轮动 + Bugfix版（修复窗口/成本/同周买回等问题）",
+  "pool": {
+    "sh512880": "证券ETF",
+    "sh512800": "银行ETF",
+    "sh512690": "白酒ETF",
+    "sz159996": "家电ETF",
+    "sz159928": "消费ETF",
+    "sh512010": "医药ETF",
+    "sh515220": "煤炭ETF",
+    "sh515210": "钢铁ETF",
+    "sz159980": "有色金属ETF",
+    "sh518880": "黄金ETF",
+    "sz159713": "稀土ETF",
+    "sz159870": "化工ETF",
+    "sh512480": "半导体ETF",
+    "sh512720": "计算机ETF",
+    "sh515070": "人工智能ETF",
+    "sh515880": "通信ETF",
+    "sh515790": "光伏ETF",
+    "sh515030": "新能源ETF",
+    "sh512660": "军工ETF",
+    "sz159770": "机器人ETF",
+    "sh515900": "电力ETF",
+    "sh512980": "传媒ETF"
+  },
+  "params": {
+    "hold_n": 2,
+    "factor_lookback": 20,
+    "entry_mom_weeks": 16,
+    "entry_ma_period": 10,
+    "trailing_stop": 1.0,
+    "ma_exit_period": 4,
+    "min_hold_weeks": 1,
+    "max_position": 1.0,
+    "bear_position": 0.7,
+    "market_ma_period": 40,
+    "commission_rate": 0.0003,
+    "slippage_rate": 0.0005
+  },
+  "metrics_full": {
+    "total_return": 621.57,
+    "annual_return": 23.59,
+    "annual_volatility": 18.82,
+    "sharpe_ratio": 1.12,
+    "max_drawdown": -15.96,
+    "max_dd_start": "2018-01-12",
+    "max_dd_end": "2019-05-10",
+    "calmar_ratio": 1.479,
+    "win_rate": 54.79,
+    "total_weeks": 480,
+    "years": 9.33
+  },
+  "metrics_2019": {
+    "total_return": 575.33,
+    "annual_return": 29.65,
+    "annual_volatility": 19.77,
+    "sharpe_ratio": 1.373,
+    "max_drawdown": -13.03,
+    "max_dd_start": "2020-08-28",
+    "max_dd_end": "2020-09-30",
+    "calmar_ratio": 2.276,
+    "win_rate": 56.46,
+    "total_weeks": 379,
+    "years": 7.36
+  },
+  "turnover": {
+    "total_trades": 480,
+    "annual_trades": 51.4,
+    "annual_turnover_pct": 1546.0,
+    "total_turnover_pct": 14425.3,
+    "avg_hold_weeks": 3.4,
+    "sell_reasons": {
+      "rotation": 224,
+      "no_signal": 15
+    }
+  },
+  "bear_pct": 41.0,
+  "benchmarks": {
+    "CSI300": {
+      "total_return": 85.75,
+      "annual_return": 6.86,
+      "annual_volatility": 20.53,
+      "sharpe_ratio": 0.212,
+      "max_drawdown": -44.71,
+      "max_dd_start": "2021-02-10",
+      "max_dd_end": "2024-02-02",
+      "calmar_ratio": 0.153,
+      "win_rate": 49.69,
+      "total_weeks": 477,
+      "years": 9.33
+    },
+    "NASDAQ": {
+      "total_return": 468.92,
+      "annual_return": 20.48,
+      "annual_volatility": 20.1,
+      "sharpe_ratio": 0.895,
+      "max_drawdown": -27.52,
+      "max_dd_start": "2021-11-19",
+      "max_dd_end": "2022-06-17",
+      "calmar_ratio": 0.744,
+      "win_rate": 46.96,
+      "total_weeks": 477,
+      "years": 9.33
+    },
+    "Gold": {
+      "total_return": 268.23,
+      "annual_return": 14.99,
+      "annual_volatility": 13.66,
+      "sharpe_ratio": 0.915,
+      "max_drawdown": -20.55,
+      "max_dd_start": "2020-08-07",
+      "max_dd_end": "2021-03-05",
+      "calmar_ratio": 0.73,
+      "win_rate": 53.25,
+      "total_weeks": 477,
+      "years": 9.33
+    }
+  }
+}
